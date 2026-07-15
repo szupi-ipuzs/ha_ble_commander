@@ -1,0 +1,22 @@
+send_command:
+  fields:
+    mac_address:
+      required: true
+      example: "AA:BB:CC:DD:EE:FF"
+      selector:
+        text:
+    service_uuid:
+      required: true
+      example: "0000180f-0000-1000-8000-00805f9b34fb"
+      selector:
+        text:
+    characteristic_uuid:
+      required: true
+      example: "00002a19-0000-1000-8000-00805f9b34fb"
+      selector:
+        text:
+    value:
+      required: true
+      example: "01abff"
+      selector:
+        text:

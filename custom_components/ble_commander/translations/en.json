@@ -1,0 +1,37 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up BLE Commander",
+        "description": "BLE Commander lets you write hex payloads to any BLE GATT characteristic through a Home Assistant action. Devices are reached via your Bluetooth proxy network (for example ESPHome proxies).\n\nAfter setup, use the **Send BLE Command** action in automations or scripts. You provide the target MAC address, service UUID, characteristic UUID, and hex payload each time you call it."
+      }
+    },
+    "abort": {
+      "already_configured": "BLE Commander is already configured."
+    }
+  },
+  "services": {
+    "send_command": {
+      "name": "Send BLE Command",
+      "description": "Connects to a BLE device using the strongest Bluetooth proxy and writes a hex value to a GATT characteristic.",
+      "fields": {
+        "mac_address": {
+          "name": "MAC address",
+          "description": "The MAC address of the target BLE device (e.g. AA:BB:CC:DD:EE:FF)."
+        },
+        "service_uuid": {
+          "name": "Service UUID",
+          "description": "GATT service UUID."
+        },
+        "characteristic_uuid": {
+          "name": "Characteristic UUID",
+          "description": "GATT characteristic UUID to write to."
+        },
+        "value": {
+          "name": "Value (hex)",
+          "description": "Hexadecimal string payload to write (e.g. 01abff)."
+        }
+      }
+    }
+  }
+}
